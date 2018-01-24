@@ -1,11 +1,11 @@
 # Open
 * decrypt and concatenate in JavaScript (with [asmcrypto/asmcrypto.js](https://github.com/asmcrypto/asmcrypto.js) and [jimmywarting/StreamSaver.js](https://github.com/jimmywarting/StreamSaver.js))
-* UI improvements:
-  * Allow to reload failed segments
 * Download to a sub-directory to allow downloading/processing more than one source at a time
 * Calculate and display ETA (remaining time)
 
 # Done
+* UI improvements:
+  * Allow to reload failed segments
 * Use parts of m3u8 URL for the filename (do not use basename only as the path contains more information)
 * UI improvements:
   * Disable Download button when no URL is entered

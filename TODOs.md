@@ -1,4 +1,5 @@
 # Open
+* add metadata to allow skipping segments (see https://medium.com/@dathanbennett/adding-chapters-to-an-mp4-file-using-ffmpeg-5e43df269687)
 * decrypt and concatenate in JavaScript (with [asmcrypto/asmcrypto.js](https://github.com/asmcrypto/asmcrypto.js) and [jimmywarting/StreamSaver.js](https://github.com/jimmywarting/StreamSaver.js))
 * Download to a sub-directory to allow downloading/processing more than one source at a time
 * Calculate and display ETA (remaining time)
